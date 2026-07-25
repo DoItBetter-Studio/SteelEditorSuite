@@ -32,9 +32,21 @@
 	  <EmbeddedResource Remove="Assets\Atlas.ico" />
 	  <EmbeddedResource Remove="Assets\default-tool.ico" />
 	  <EmbeddedResource Remove="Assets\Echo.ico" />
+	  <EmbeddedResource Remove="Assets\Forge.ico" />
+	  <EmbeddedResource Remove="Assets\Forge.png" />
 	  <EmbeddedResource Remove="Assets\Mapper.ico" />
 	  <EmbeddedResource Remove="Assets\Pigment.ico" />
 	  <EmbeddedResource Remove="Assets\SteelEditorSuite.ico" />
+	</ItemGroup>
+
+
+	<ItemGroup>
+	  <None Remove="Assets\Forge.ico" />
+	</ItemGroup>
+
+
+	<ItemGroup>
+	  <ApplicationDefinition Include="Assets\Forge.ico" />
 	</ItemGroup>
 
 
@@ -44,6 +56,10 @@
 	    <CopyToOutputDirectory>Always</CopyToOutputDirectory>
 	  </AvaloniaResource>
 	  <AvaloniaResource Include="Assets\Echo.ico" />
+	  <AvaloniaResource Include="Assets\Forge.ico">
+	    <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+	  </AvaloniaResource>
+	  <AvaloniaResource Include="Assets\Forge.png" />
 	  <AvaloniaResource Include="Assets\Mapper.ico" />
 	  <AvaloniaResource Include="Assets\Pigment.ico" />
 	  <AvaloniaResource Include="Assets\SteelEditorSuite.ico" />
